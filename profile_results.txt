@@ -1,0 +1,38 @@
+         8180 function calls (7938 primitive calls) in 4.808 seconds
+
+   Ordered by: cumulative time
+   List reduced from 663 to 30 due to restriction <30>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.000    0.000    4.808    4.808 <string>:15(test_speed)
+        1    0.000    0.000    4.808    4.808 D:\Medical-Diagnosis-AI\venv\Lib\site-packages\django\contrib\auth\models.py:172(create_user)
+        1    0.000    0.000    4.808    4.808 D:\Medical-Diagnosis-AI\venv\Lib\site-packages\django\contrib\auth\models.py:158(_create_user)
+        1    0.000    0.000    2.614    2.614 D:\Medical-Diagnosis-AI\venv\Lib\site-packages\django\contrib\auth\base_user.py:61(save)
+      9/1    0.000    0.000    2.614    2.614 D:\Medical-Diagnosis-AI\venv\Lib\site-packages\django\db\models\base.py:811(save)
+      9/1    0.001    0.000    2.613    2.613 D:\Medical-Diagnosis-AI\venv\Lib\site-packages\django\db\models\base.py:920(save_base)
+        9    0.001    0.000    2.598    0.289 D:\Medical-Diagnosis-AI\venv\Lib\site-packages\django\db\models\base.py:1039(_save_table)
+        1    0.000    0.000    2.194    2.194 D:\Medical-Diagnosis-AI\venv\Lib\site-packages\django\contrib\auth\models.py:143(_create_user_object)
+        1    0.000    0.000    2.194    2.194 D:\Medical-Diagnosis-AI\venv\Lib\site-packages\django\contrib\auth\hashers.py:100(make_password)
+        1    0.000    0.000    2.193    2.193 D:\Medical-Diagnosis-AI\venv\Lib\site-packages\django\contrib\auth\hashers.py:330(encode)
+        1    0.000    0.000    2.193    2.193 D:\Medical-Diagnosis-AI\venv\Lib\site-packages\django\utils\crypto.py:70(pbkdf2)
+        1    2.193    2.193    2.193    2.193 {built-in method _hashlib.pbkdf2_hmac}
+     47/5    0.000    0.000    2.191    0.438 D:\Medical-Diagnosis-AI\venv\Lib\site-packages\django\dispatch\dispatcher.py:179(send)
+    17/10    0.000    0.000    2.156    0.216 D:\Medical-Diagnosis-AI\venv\Lib\site-packages\django\db\models\manager.py:85(manager_method)
+        8    0.000    0.000    2.144    0.268 D:\Medical-Diagnosis-AI\venv\Lib\site-packages\django\db\models\base.py:1213(_do_insert)
+        8    0.000    0.000    2.143    0.268 D:\Medical-Diagnosis-AI\venv\Lib\site-packages\django\db\models\query.py:1893(_insert)
+        8    0.001    0.000    2.140    0.267 D:\Medical-Diagnosis-AI\venv\Lib\site-packages\django\db\models\sql\compiler.py:1914(execute_sql)
+        8    0.000    0.000    2.090    0.261 D:\Medical-Diagnosis-AI\venv\Lib\site-packages\django\db\backends\base\operations.py:373(fetch_returned_rows)
+       10    0.000    0.000    2.090    0.209 D:\Medical-Diagnosis-AI\venv\Lib\site-packages\django\db\utils.py:99(inner)
+        8    2.089    0.261    2.089    0.261 {method 'fetchall' of 'sqlite3.Cursor' objects}
+        7    0.000    0.000    1.732    0.247 D:\Medical-Diagnosis-AI\venv\Lib\site-packages\django\db\models\query.py:653(create)
+        1    0.000    0.000    1.457    1.457 D:\Medical-Diagnosis-AI\diagnosis_app\models.py:268(notify_admin_on_new_user)
+       10    0.000    0.000    0.482    0.048 D:\Medical-Diagnosis-AI\venv\Lib\site-packages\django\db\backends\utils.py:120(execute)
+       10    0.000    0.000    0.477    0.048 D:\Medical-Diagnosis-AI\venv\Lib\site-packages\django\db\backends\utils.py:78(execute)
+       10    0.000    0.000    0.477    0.048 D:\Medical-Diagnosis-AI\venv\Lib\site-packages\django\db\backends\utils.py:88(_execute_with_wrappers)
+       10    0.000    0.000    0.477    0.048 D:\Medical-Diagnosis-AI\venv\Lib\site-packages\django\db\backends\utils.py:94(_execute)
+       10    0.000    0.000    0.477    0.048 D:\Medical-Diagnosis-AI\venv\Lib\site-packages\django\db\backends\sqlite3\base.py:353(execute)
+       20    0.477    0.024    0.477    0.024 {function SQLiteCursorWrapper.execute at 0x000001E4A588B420}
+        2    0.000    0.000    0.452    0.226 D:\Medical-Diagnosis-AI\venv\Lib\site-packages\django\db\models\sql\compiler.py:1594(execute_sql)
+        1    0.000    0.000    0.451    0.451 D:\Medical-Diagnosis-AI\diagnosis_app\models.py:180(save_user_profile)
+
+

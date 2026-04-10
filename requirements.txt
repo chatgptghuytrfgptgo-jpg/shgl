@@ -1,0 +1,5 @@
+django
+django-jsonfield
+google-generativeai
+python-dotenv
+# Add any other missing requirements if they appear during the run
